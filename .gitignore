@@ -1,0 +1,46 @@
+# Dependencies and generated output
+node_modules/
+dist/
+artifacts/
+coverage/
+.vite/
+.cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Runtime and local user data
+custom-presets.json
+relay-model-catalog.json
+ps-cloud-ai-startup-status.txt
+*.log
+*.tmp
+
+# Packaged builds
+*.zip
+*.ccx
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Internal project records that are not part of the public distribution
+docs/audits/
+docs/plans/
+docs/GENERATION_TEST_BUDGET.md
+
+# Machine-specific Windows deployment helpers kept only in the local workspace
+tools/deploy-windows.ps1
+tools/windows-*
+tests/windows-guardian.test.ts

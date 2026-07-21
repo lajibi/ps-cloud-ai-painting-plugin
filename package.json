@@ -1,0 +1,57 @@
+{
+  "name": "ps-cloud-ai-painting-plugin",
+  "version": "0.6.1",
+  "description": "An open-source Photoshop 2026 UXP assistant for AI-assisted line art cleanup, flat colors, and style rendering.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lajibi/ps-cloud-ai-painting-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lajibi/ps-cloud-ai-painting-plugin/issues"
+  },
+  "homepage": "https://github.com/lajibi/ps-cloud-ai-painting-plugin#readme",
+  "keywords": [
+    "photoshop",
+    "uxp",
+    "ai-image-editing",
+    "gpt-image",
+    "gemini",
+    "digital-painting"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "npm run typecheck && vite build",
+    "verify": "npm run typecheck && npm run test && npm run build",
+    "validate:package": "node tools/validate-package.mjs",
+    "check": "npm run verify && npm run validate:package",
+    "package:zip": "node tools/package.mjs"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "fast-png": "^7.0.1",
+    "jpeg-js": "^0.4.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@adobe-uxp-types/photoshop": "0.1.8",
+    "@adobe-uxp-types/uxp": "0.1.4",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "archiver": "^7.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^4.1.10"
+  }
+}
